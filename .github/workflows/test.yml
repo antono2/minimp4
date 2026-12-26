@@ -54,7 +54,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: vlang/vc
-          ref: d49f0ca903a494d4251e23d8fc8912b7a7e22bf7
+          ref: 27d6a10ef53c87e989bec542bfd0d2049ea29a79
           path: toolchain/v/vc
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
