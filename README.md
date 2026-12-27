@@ -114,6 +114,10 @@ callbacks with TinyCC and GCC on Linux, TinyCC and MSVC on Windows, and Clang on
 macOS. Windows bootstraps the compiler with both TinyCC and MSVC. The compiler's
 default frontend is used throughout.
 
+If a newer V regresses, the [previously tested toolchain](https://github.com/antono2/minimp4/blob/cf2e34a38a884195e2678806dc4806a21a0817a5/toolchain.json)
+records the fallback V, VC and TinyCC revisions. With that compiler on PATH,
+run the same test command for your platform.
+
 For Windows, CI also passes `-cflags /DWIN32_LEAN_AND_MEAN` so that Windows
 headers do not load legacy Winsock before Winsock2.
 
