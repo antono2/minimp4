@@ -8,6 +8,8 @@ Low-level V bindings for the bundled
 The module exposes MP4 demuxing and muxing structures and functions, including
 sample offsets/timestamps and AVC parameter-set access used by
 [`v_vulkan_video`](https://github.com/antono2/v_vulkan_video).
+For a runnable consumer, follow the [Vulkan Video quick start](https://github.com/antono2/v_vulkan_video/blob/master/QUICKSTART.md).
+The player opens an MP4 file and shows the decoded frames in a window.
 
 This is a container library, not an audio or video codec. It does not decode
 compressed samples into pixels or audio.
